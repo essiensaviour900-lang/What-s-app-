@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join Our WhatsApp Group</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+    }
+    .card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      max-width: 400px;
+      width: 100%;
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: #222;
+    }
+    p {
+      font-size: 16px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+    a.button {
+      display: inline-block;
+      background: #25d366;
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 30px;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+    a.button:hover {
+      background: #20b358;
+    }
+    .footer {
+      margin-top: 25px;
+      font-size: 14px;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🚀 Join Our WhatsApp Group</h1>
+    <p>Be part of our community! Click below to join the latest group link.</p>
+    <a href="https://chat.whatsapp.com/XXXXXXXXXXX" class="button" target="_blank">Join Now</a>
+    <div class="footer">
+      <p>Follow us on <a href="https://youtube.com" target="_blank">YouTube</a> | <a href="https://facebook.com" target="_blank">Facebook</a></p>
+    </div>
+  </div>
+</body>
+</html>
